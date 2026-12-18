@@ -13,6 +13,6 @@ lang: th
 
 ## ผลงาน
 
-- [Static Source Code Analysis (SAST)](https://jakkapat1513123.github.io/StaticSourceCodeAnalysis) — รายงานการตรวจความปลอดภัยของซอร์สโค้ด พร้อมตัวอย่างจากระบบจองสนามกีฬา
+- [Static Source Code Analysis (SAST)](https://jakkapat1513123.github.io/Static-Source-Code-Analysis) — รายงานการตรวจความปลอดภัยของซอร์สโค้ด พร้อมตัวอย่างจากระบบจองสนามกีฬา
 
-[← กลับไปหน้างาน SAST](https://jakkapat1513123.github.io/StaticSourceCodeAnalysis)
+[← กลับไปหน้างาน SAST](https://jakkapat1513123.github.io/Static-Source-Code-Analysis)
