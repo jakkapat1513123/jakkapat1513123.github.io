@@ -1,3 +1,8 @@
+---
+layout: default
+title: Let's Collab
+lang: th
+---
 # [ Let's Collab ] งานกลุ่ม
 
 ทดลองสร้าง user ของแต่ละคนบน Linux Server แล้วให้ทุกคนในกลุ่ม SSH เข้ามาพร้อมกันจากคนละแอปและคนละอุปกรณ์
