@@ -70,7 +70,7 @@ lang: th
 ## สมาชิกกลุ่ม ซอลคลองหลวง
 
 - Jakkapat Srimek 6730200031 (`jakkapat`) · [ดูรายงาน](https://jakkapat1513123.github.io/Lets-collab)
-- Matnalin Chotwattanasakul 6730200685 (`matnalin`)
+- Matnalin Chotwattanasakul 6730200685 (`matnalin`) · [ดูรายงาน](https://matnalinc-dotcom.github.io/Lets-collab)
 - Piyongkul Tongrujiroj 6730200618 (`piyongkul`) · [ดูรายงาน](https://kluaykai.github.io/Lets-collab)
 - Nathawat Thalanggan 6730200138 (`nathawat`) · [ดูรายงาน](https://nathawat138.github.io/Lets-collab)
 
